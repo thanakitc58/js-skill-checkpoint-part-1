@@ -1,7 +1,7 @@
 // Question #4
 const inventory = [
   { name: "Apple", price: 35, quantity: 100 },
-  { name: "Banana", price: 10, quantity: 511 },
+  { name: "Banana", price: 10, quantity: 522 },
   { name: "Orange", price: 30, quantity: 60 },
 ];
 // เริ่มเขียนโค้ดตรงนี้
@@ -13,13 +13,14 @@ console.log(minQuantity);
 
 
 for (let i = 0; i < inventory.length; i++) {
-
       if(inventory[i].quantity < minQuantity){
         minQuantity = inventory[i].quantity
+        namefuit = inventory[i].name
       }
   
 }
 //ลองเปลี่ยน quantity 
-console.log(minQuantity);
+//เกือบลืมใส่ผลลัพธ์ตามโจท*****
+console.log(`สินค้าที่มีจำนวนต่ำที่สุดในคลังสินค้าคือ ${namefuit} ${minQuantity} ชิ้น`);
 
 

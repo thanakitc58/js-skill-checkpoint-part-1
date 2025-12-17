@@ -3,7 +3,6 @@ let userPassword = "";
 // เริ่มเขียนโค้ดตรงนี้
 
 //ต้องหาความยาวลอง .lentg
-
 function checkPasswordStrength(userPassword) {
 
     // ประกาศตัวแปรมาเก็บข้อความก่อน 
